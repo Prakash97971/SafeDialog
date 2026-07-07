@@ -1,0 +1,7 @@
+transformers
+streamlit
+groq
+python-dotenv
+scikit-learn
+pandas
+pypdf
